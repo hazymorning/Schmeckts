@@ -104,9 +104,7 @@ Genauso wichtig:
 
 - Deine Daten bleiben lokal auf deinem Gerät.
 - Datenschutz wird ernst genommen, nicht nur behauptet.
-- Das Design wird von mir selbst sehr genau vorgegeben, da der typische "KI Look" wirklich nicht sein muss.
-
-Wer es genau wissen will: Der komplette Code liegt hier im Repo.
+- Mau ist glücklich.
 
 </details>
 
